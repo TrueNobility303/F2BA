@@ -33,11 +33,11 @@ Run F2SA-p [1] with the command
 ```
 python -u l2reg.py --alg F2SA_p --w_lr 0.1 --p {%p}
 ```
-In our experiments, we compare p in $\\{2,3,5,8,10\\}$.  The lowel-level probelms are solved in parallel to maximize the utilization of computing resources.
+In our experiments, we compare p in $\\{2,3,5,8,10\\}$.  The lower-level probelms are solved in parallel to maximize the utilization of computing resources.
 
 ## Reference 
 
 * [1] **Lesi Chen**, Junru Li, El Mahdi Chayti, and Jingzhao Zhang, _Faster Gradient Methods for Highly-smooth Stochastic Bilevel Optimization_ [[ICLR 2026]](https://arxiv.org/abs/2509.02937)
-* [2] **Lesi Chen** and Jingzhao Zhang. _On the Condition Number Dependency in Bilevel Optimization_ [[arXiv 2025]](https://arxiv.org/abs/2511.22331)
+* [2] **Lesi Chen**, Kaiyi Ji, and Jingzhao Zhang. _On the Condition Number Dependency in Bilevel Optimization_ [[JMLR 2026]](https://arxiv.org/abs/2511.22331)
 
 
