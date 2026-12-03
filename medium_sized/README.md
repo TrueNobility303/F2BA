@@ -27,7 +27,7 @@ python -u l2reg.py --alg AccF2BA --x_momentum 0.5
 You may need to tune the momentum parameter for different problems. For example, in our problem, we find `--x_momentum 0.9` is not good while  `--x_momentum 0.5` performs well. 
 The same situation holds for the `AccF2BA` method.
 
-You can also run `synthetic_experiment.py' followed by `plot_synthetic.py' to observe how our proposed acceleration strategy improves performance across problems with different condition numbers on a synthetic function with a controllable condition number.
+You can also run `synthetic_experiment.py` followed by `plot_synthetic.py` to observe how our proposed acceleration strategy improves performance across problems with different condition numbers on a synthetic function with a controllable condition number.
 
 ### Stochastic case: use high-order finite difference.
 
