@@ -27,13 +27,15 @@ python -u l2reg.py --alg AccF2BA --x_momentum 0.5
 You may need to tune the momentum parameter for different problems. For example, in our problem, we find `--x_momentum 0.9` is not good while  `--x_momentum 0.5` performs well. 
 The same situation holds for the `AccF2BA` method.
 
+You can also run `synthetic_experiment.py' followed by `plot_synthetic.py' to observe how our proposed acceleration strategy improves performance across problems with different condition numbers on a synthetic function with a controllable condition number.
+
 ### Stochastic case: use high-order finite difference.
 
 Run F2SA-p [1] with the command
 ```
 python -u l2reg.py --alg F2SA_p --w_lr 0.1 --p {%p}
 ```
-In our experiments, we compare p in $\\{2,3,5,8,10\\}$.  The lower-level probelms are solved in parallel to maximize the utilization of computing resources.
+In our experiments, we compare p in $\\{2,3,5,8,10\\}$.  The lower-level problems are solved in parallel to maximize the utilization of computing resources.
 
 ## Reference 
 
