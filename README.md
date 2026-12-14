@@ -8,7 +8,7 @@ Official repository for "Near-Optimal Nonconvex-Strongly-Convex Bilevel Optimiza
 
 * (2026/11) Our lower bound paper [4] was accepted by JMLR 2026.
 
-* (2026/11) [Zhang et al.](https://arxiv.org/abs/2610.03633) showed the tight stochastic lower bound of $\Omega(\kappa^11 \epsilon^{-6})$, indicating that our stochastic method [1] is optimal up to logarithmic factors.
+* (2026/11) [Zhang et al.](https://arxiv.org/abs/2610.03633) showed the tight stochastic lower bound of $\Omega(\kappa^{11} \epsilon^{-6})$, indicating that our stochastic method [1] is optimal up to logarithmic factors.
  
 * (2026/10) [Gu, Wu, & Yang](https://arxiv.org/abs/2609.21905) improved our stochastic lower bound in [4] to $\Omega(\kappa^8 \epsilon^{-6})$, showing our stochastic method [1] is tight in $\epsilon$. In the follow-up [Pan and Yang](https://arxiv.org/abs/2610.01843), they also showed that our stochastic method for highly smooth problems is also tight in $\epsilon$.
 
